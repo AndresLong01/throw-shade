@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bjcr15uh2bkg4"]
+
+[ext_resource type="Material" uid="uid://bygvvriqbl0b7" path="res://assets/chapter_01/matrices/built_ins/materials/billboard_effect.tres" id="1_bdsdq"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_gx1sf"]
+
+[node name="Billboard" type="Node3D" unique_id=574894926]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1834634154]
+material_override = ExtResource("1_bdsdq")
+mesh = SubResource("QuadMesh_gx1sf")

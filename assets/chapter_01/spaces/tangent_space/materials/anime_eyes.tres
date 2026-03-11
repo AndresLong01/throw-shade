@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bxbv7y5mi16wa"]
+
+[ext_resource type="Shader" uid="uid://r50csi2hcw2c" path="res://assets/chapter_01/spaces/tangent_space/materials/shaders/anime_eyes.gdshader" id="1_swbp1"]
+[ext_resource type="Texture2D" uid="uid://dvi02l7puuhok" path="res://assets/chapter_01/spaces/tangent_space/textures/eye_depth.png" id="2_bd5p5"]
+[ext_resource type="Texture2D" uid="uid://cily7ui0naf8q" path="res://assets/chapter_01/spaces/tangent_space/textures/eye_colorful_color.png" id="2_i5662"]
+[ext_resource type="Texture2D" uid="uid://l62ja1gpfxeg" path="res://assets/chapter_01/spaces/tangent_space/textures/eye_border.png" id="2_mtjgs"]
+[ext_resource type="Texture2D" uid="uid://dx3ifab07x7e4" path="res://assets/chapter_01/spaces/tangent_space/textures/eye_shine.png" id="5_vtx87"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_swbp1")
+shader_parameter/main_tex = ExtResource("2_i5662")
+shader_parameter/depth_mask = ExtResource("2_bd5p5")
+shader_parameter/border = ExtResource("2_mtjgs")
+shader_parameter/shine = ExtResource("5_vtx87")
+shader_parameter/tex_offset = 0.30000000447036

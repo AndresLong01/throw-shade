@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://diobg333pt4qw"]
+
+[ext_resource type="Shader" uid="uid://kx45hagnewsm" path="res://assets/chapter_01/matrices/custom/materials/shaders/transformations.gdshader" id="1_yd7tt"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_yd7tt")

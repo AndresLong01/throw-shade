@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bygvvriqbl0b7"]
+
+[ext_resource type="Shader" uid="uid://c15b6s2laakne" path="res://assets/chapter_01/matrices/built_ins/materials/shaders/billboard_effect.gdshader" id="1_3fw7w"]
+[ext_resource type="Texture2D" uid="uid://b6xm6h8h65p8w" path="res://assets/chapter_01/matrices/built_ins/materials/textures/item_box_symbol_tex.png" id="2_s5y4r"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_3fw7w")
+shader_parameter/main_tex = ExtResource("2_s5y4r")
